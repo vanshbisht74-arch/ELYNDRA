@@ -83,4 +83,3 @@ This project is 100% original. All naming conventions, lore, regions, and visual
 - [ ] Combat/Challenge mini-games.
 
 ---
-© 2024 Aetherwell Systems. Built for elite portfolio showcase.
